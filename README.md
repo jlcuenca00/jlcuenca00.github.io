@@ -53,6 +53,8 @@ Current credentials shown in the Developer portfolio:
 
 - **Introduction to Generative AI** — Google Skills, [official course badge](https://www.skills.google/public_profiles/be0ba4e7-d89c-4cfa-8afc-b9a8ec34a66a/badges/30422400)
 
+- **Building effective human-agent teams (beta)** — Claude Academy, 18 December 2026, [verified completion badge](https://academy.claude.com/verify/d5a73112d0d3ac4c3783753d45345d18)
+
 Original certificate PDFs open directly from the portfolio. freeCodeCamp certificates include issuer verification links; the Google Skills badge opens its official award page.
 
 ## Resume / CV
