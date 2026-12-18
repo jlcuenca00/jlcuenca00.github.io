@@ -51,7 +51,9 @@ Current credentials shown in the Developer portfolio:
 - **Front End Development Libraries V8** — freeCodeCamp, 18 May 2025
 - **Legacy Responsive Web Design V8** — freeCodeCamp, 11 February 2025
 
-Original certificate PDFs open directly from the portfolio. freeCodeCamp certificates also include issuer verification links.
+- **Introduction to Generative AI** — Google Skills, [official course badge](https://www.skills.google/public_profiles/be0ba4e7-d89c-4cfa-8afc-b9a8ec34a66a/badges/30422400)
+
+Original certificate PDFs open directly from the portfolio. freeCodeCamp certificates include issuer verification links; the Google Skills badge opens its official award page.
 
 ## Resume / CV
 
