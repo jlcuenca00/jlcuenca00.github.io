@@ -1,0 +1,48 @@
+name: Rebuilt portfolio pages
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "developer/**"
+      - "photography/**"
+      - ".github/scripts/rebuild-check.cjs"
+      - ".github/workflows/portfolio-pages.yml"
+  push:
+    branches: [main]
+    paths:
+      - "developer/**"
+      - "photography/**"
+      - ".github/scripts/rebuild-check.cjs"
+      - ".github/workflows/portfolio-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install browser-audit tools
+        run: npm install --no-save playwright @axe-core/playwright
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Serve portfolio
+        run: |
+          python3 -m http.server 4173 > /tmp/portfolio-http.log 2>&1 &
+          for i in {1..30}; do
+            if curl -fsS http://127.0.0.1:4173/developer/ > /dev/null; then
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/portfolio-http.log
+          exit 1
+      - name: Check rebuilt pages
+        run: node .github/scripts/rebuild-check.cjs

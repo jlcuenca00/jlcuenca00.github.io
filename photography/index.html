@@ -1,198 +1,859 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta
-            name="description"
-            content="Creator portfolio of Jake Cuenca — photography, film, visual storytelling, and selected frames."
-        />
-        <meta name="theme-color" content="#050505" />
-        <title>Jake Cuenca — Creator</title>
-
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;700&display=swap"
-            rel="stylesheet"
-        />
-        <link rel="stylesheet" href="../assets/css/base.css" />
-        <link rel="stylesheet" href="style.css" />
-        <link rel="stylesheet" href="wcag.css?v=20260904-1" />
-        <script src="../assets/js/site.js" defer></script>
-        <script src="script.js?v=20260829-2" defer></script>
-        <script src="gallery-additions.js?v=20260829-1" defer></script>
-        <script src="wcag.js?v=20260904-2" defer></script>
-    </head>
-
-    <body class="photography-page">
-        <nav class="creator-nav" aria-label="Creator portfolio navigation">
-            <a class="creator-brand" href="../index.html" aria-label="Return to portfolio landing page">
-                <span>J/C</span>
-                <small>CREATOR</small>
-            </a>
-
-            <div class="creator-nav__links">
-                <a href="#work">WORK</a>
-                <a href="#motion">MOTION</a>
-                <a href="#about">ABOUT</a>
-                <a href="#contact">CONTACT</a>
-                <a class="world-switch" href="../developer/index.html">DEVELOPER ↗</a>
-            </div>
-        </nav>
-
-        <main>
-            <section class="creator-hero" id="top">
-                <div class="hero-image" aria-hidden="true">
-                    <img
-                        src="https://live.staticflickr.com/65535/55044685184_893a6b55e6_b.jpg"
-                        alt=""
-                        fetchpriority="high"
-                        decoding="async"
-                    />
-                    <div class="hero-image__veil"></div>
-                </div>
-
-                <div class="creator-hero__meta reveal">
-                    <span>PHOTOGRAPHER / FILMMAKER</span>
-                    <span>DUMAGUETE, PH</span>
-                    <span><span data-current-year>2026</span> / SELECTED WORK</span>
-                </div>
-
-                <div class="creator-hero__title reveal">
-                    <p>JAKE CUENCA</p>
-                    <h1>
-                        LIGHT.<br />
-                        MOTION.<br />
-                        <span>MEMORY.</span>
-                    </h1>
-                </div>
-
-                <div class="creator-hero__foot reveal">
-                    <p>Street photography, visual stories, and motion shaped around atmosphere and human moments.</p>
-                    <a href="#work">ENTER THE WORK ↓</a>
-                </div>
-            </section>
-
-            <section class="creator-intro" aria-label="Creator statement">
-                <p class="intro-index reveal">01 / POINT OF VIEW</p>
-                <div class="intro-statement reveal">
-                    <p>
-                        I’m interested in the moment that feels almost ordinary—until light, timing,
-                        distance, or a reflection turns it into something else.
-                    </p>
-                </div>
-            </section>
-
-            <section class="selected-work" id="work" aria-labelledby="work-title">
-                <header class="creator-section-head reveal">
-                    <div>
-                        <span>02 / SELECTED FRAMES</span>
-                        <h2 id="work-title">PHOTOGRAPHY</h2>
-                    </div>
-                    <p>Selected street and visual work. Click any frame to inspect.</p>
-                </header>
-
-                <div id="photo-container" class="editorial-gallery" aria-live="polite"></div>
-            </section>
-
-            <section class="motion-section" id="motion" aria-labelledby="motion-title">
-                <header class="creator-section-head reveal">
-                    <div>
-                        <span>03 / MOTION</span>
-                        <h2 id="motion-title">FILM / VIDEO</h2>
-                    </div>
-                    <p>Selected motion work and short-form storytelling.</p>
-                </header>
-
-                <div class="motion-list">
-                    <article class="motion-item reveal">
-                        <div class="motion-visual motion-visual--one" aria-hidden="true">
-                            <span>PLAY</span>
-                            <strong>01</strong>
-                        </div>
-                        <div class="motion-copy">
-                            <span>SHORT FILM / 2025</span>
-                            <h3>THE HALLOWEEN CUT</h3>
-                            <p>Atmospheric short-form horror built around pacing, framing, and practical visual tension.</p>
-                        </div>
-                    </article>
-
-                    <article class="motion-item reveal">
-                        <div class="motion-visual motion-visual--two" aria-hidden="true">
-                            <span>PLAY</span>
-                            <strong>02</strong>
-                        </div>
-                        <div class="motion-copy">
-                            <span>COMEDY / 2025</span>
-                            <h3>SCHOOL SKIT #1</h3>
-                            <p>Fast-paced campus storytelling with an emphasis on timing, coverage, and edit rhythm.</p>
-                        </div>
-                    </article>
-                </div>
-            </section>
-
-            <section class="creator-about" id="about" aria-labelledby="about-title">
-                <div class="about-index reveal">
-                    <span>04 / ABOUT</span>
-                    <span>OBSERVE → FRAME → REMEMBER</span>
-                </div>
-
-                <div class="creator-about__main reveal">
-                    <h2 id="about-title">THE CAMERA<br />IS THE EXCUSE.</h2>
-                    <div class="creator-about__copy">
-                        <p>
-                            The real interest is observation: people, places, movement, coincidence,
-                            and the small visual details that would otherwise disappear.
-                        </p>
-                        <p>
-                            My work moves between still photography and filmmaking, with an emphasis
-                            on atmosphere, composition, and images that feel lived-in rather than staged.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="kit-line reveal" aria-label="Selected creative kit">
-                    <span>FUJIFILM X-S20</span>
-                    <span>XF 18–55 F/2.8–4</span>
-                    <span>VILTROX 56MM</span>
-                    <span>DJI RS4 MINI</span>
-                    <span>PREMIERE / DAVINCI / LIGHTROOM</span>
-                </div>
-            </section>
-
-            <section class="creator-contact" id="contact" aria-labelledby="contact-title">
-                <div class="contact-index reveal">
-                    <span>05 / CONTACT</span>
-                    <span>AVAILABLE FOR COLLABORATION</span>
-                </div>
-
-                <div class="creator-contact__main reveal">
-                    <h2 id="contact-title">MAKE IT<br /><span>WORTH SEEING.</span></h2>
-                    <div class="creator-contact__links">
-                        <a href="mailto:cuencajakekevin@gmail.com">EMAIL ↗</a>
-                        <a href="../developer/index.html">ENTER DEVELOPER ↗</a>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="creator-footer">
-            <span>JAKE CUENCA © <span data-current-year>2026</span></span>
-            <a href="#top">BACK TO TOP ↑</a>
-        </footer>
-
-        <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Photo preview">
-            <button id="close-lightbox" class="lightbox-close" type="button" aria-label="Close photo preview">CLOSE ×</button>
-            <button id="prev-lightbox" class="lightbox-nav lightbox-nav--prev" type="button" aria-label="Previous photo">←</button>
-            <div class="lightbox-stage">
-                <img id="lightbox-img" src="" alt="" />
-                <div class="lightbox-caption">
-                    <span id="lightbox-count">01 / 37</span>
-                    <p id="lightbox-text">Selected photograph</p>
-                </div>
-            </div>
-            <button id="next-lightbox" class="lightbox-nav lightbox-nav--next" type="button" aria-label="Next photo">→</button>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Photography and visual stories by Jake Cuenca. People, places, and the moments in between, from Dumaguete, Philippines."
+    />
+    <meta name="theme-color" content="#24211e" />
+    <title>Jake Cuenca — Photographs & Stories</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css?v=20261229" />
+    <script src="script.js?v=20261229" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="nav">
+      <a class="brand" href="../index.html"
+        >Jake Cuenca<span>PHOTOGRAPHS & STORIES</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#photographs">Photographs</a
+        ><a href="#about">A little about me</a><a href="#contact">Say hello ↗</a
+        ><a class="world-link" href="../developer/index.html">Developer ↗</a>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero" id="top">
+        <div class="hero-kicker">
+          <span>AN ONGOING COLLECTION</span><span>DUMAGUETE, PHILIPPINES</span>
         </div>
-    </body>
+        <div class="hero-heading">
+          <h1>Life, <em>as it happens.</em></h1>
+          <p>
+            The familiar.<br />
+            The fleeting.<br />
+            The feeling of being there.
+          </p>
+        </div>
+        <figure class="hero-photo">
+          <img
+            src="images/frames/55495191254_1c1f1db4fa_b.jpg"
+            alt="A red-shirted onlooker watches a ferry and a swimmer at sea"
+            width="1024"
+            height="683"
+            fetchpriority="high"
+          />
+          <figcaption>
+            <span>A MOMENT BY THE WATER</span><span>01 — JAKE CUENCA</span>
+          </figcaption>
+          <a href="#photographs" class="hero-badge"
+            >A closer<br /><em>look.</em><span>↓</span></a
+          >
+        </figure>
+        <div class="hero-foot">
+          <span>PHOTOGRAPHY / FILM / OBSERVATION</span>
+          <p>
+            Sometimes the smallest moments<br />are the ones that stay with you.
+          </p>
+          <a href="#photographs">Selected photographs ↓</a>
+        </div>
+      </section>
+      <section
+        class="gallery-section"
+        id="photographs"
+        aria-labelledby="gallery-title"
+      >
+        <header class="gallery-heading">
+          <div>
+            <span class="eyebrow">THE WAY I SEE IT</span>
+            <h2 id="gallery-title">Collected <em>moments.</em><sup>37</sup></h2>
+          </div>
+          <div
+            class="view-controls"
+            role="group"
+            aria-label="Gallery layout"
+            hidden
+          >
+            <button type="button" data-view="editorial" aria-pressed="true">
+              Editorial</button
+            ><span aria-hidden="true">/</span
+            ><button type="button" data-view="contact" aria-pressed="false">
+              Contact sheet
+            </button>
+          </div>
+        </header>
+        <div class="gallery-intro">
+          <p>
+            People, passing light, and the quiet coincidences of everyday
+            life.<br />A selection of photographs, in no particular hurry.
+          </p>
+          <span>CLICK A FRAME TO STAY A WHILE ↗</span>
+        </div>
+        <div class="gallery" id="gallery">
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495191254_1c1f1db4fa_b.jpg"
+              data-photo="0"
+              aria-label="Enlarge photograph 1: A red-shirted onlooker watches a ferry and a swimmer at sea"
+              ><img
+                src="images/frames/55495191254_1c1f1db4fa_b.jpg"
+                alt="A red-shirted onlooker watches a ferry and a swimmer at sea"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 01</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495190944_b5dd7214de_b.jpg"
+              data-photo="1"
+              aria-label="Enlarge photograph 2: A person floats in rippling water, photographed in black and white"
+              ><img
+                src="images/frames/55495190944_b5dd7214de_b.jpg"
+                alt="A person floats in rippling water, photographed in black and white"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption>
+              <span>FRAME 02</span><span>BLACK & WHITE</span>
+            </figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55494037777_da655f7c5b_b.jpg"
+              data-photo="2"
+              aria-label="Enlarge photograph 3: A person works among rocks and debris in black and white"
+              ><img
+                src="images/frames/55494037777_da655f7c5b_b.jpg"
+                alt="A person works among rocks and debris in black and white"
+                width="683"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption>
+              <span>FRAME 03</span><span>BLACK & WHITE</span>
+            </figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495408135_62d5f3a6c7_b.jpg"
+              data-photo="3"
+              aria-label="Enlarge photograph 4: A person carrying a bicycle walks along a rural path"
+              ><img
+                src="images/frames/55495408135_62d5f3a6c7_b.jpg"
+                alt="A person carrying a bicycle walks along a rural path"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption>
+              <span>FRAME 04</span><span>BLACK & WHITE</span>
+            </figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495407480_0a369cb2ee_b.jpg"
+              data-photo="4"
+              aria-label="Enlarge photograph 5: A colorful shirt hangs above a city street"
+              ><img
+                src="images/frames/55495407480_0a369cb2ee_b.jpg"
+                alt="A colorful shirt hangs above a city street"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 05</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495126778_200d85f0b1_b.jpg"
+              data-photo="5"
+              aria-label="Enlarge photograph 6: A seated man beside steps, photographed in black and white"
+              ><img
+                src="images/frames/55495126778_200d85f0b1_b.jpg"
+                alt="A seated man beside steps, photographed in black and white"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption>
+              <span>FRAME 06</span><span>BLACK & WHITE</span>
+            </figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495187199_5527b08580_b.jpg"
+              data-photo="6"
+              aria-label="Enlarge photograph 7: A car beneath silhouetted hills and an orange sunset"
+              ><img
+                src="images/frames/55495187199_5527b08580_b.jpg"
+                alt="A car beneath silhouetted hills and an orange sunset"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 07</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495126293_a7f3319ed1_b.jpg"
+              data-photo="7"
+              aria-label="Enlarge photograph 8: A person flips through the air above the beach at sunset"
+              ><img
+                src="images/frames/55495126293_a7f3319ed1_b.jpg"
+                alt="A person flips through the air above the beach at sunset"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 08</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495187004_91453bb1b6_b.jpg"
+              data-photo="8"
+              aria-label="Enlarge photograph 9: A Coca-Cola sign catches the light against a dark storefront"
+              ><img
+                src="images/frames/55495187004_91453bb1b6_b.jpg"
+                alt="A Coca-Cola sign catches the light against a dark storefront"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 09</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495012911_071a48561d_b.jpg"
+              data-photo="9"
+              aria-label="Enlarge photograph 10: A distant figure stands beneath bright floodlights at night"
+              ><img
+                src="images/frames/55495012911_071a48561d_b.jpg"
+                alt="A distant figure stands beneath bright floodlights at night"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 10</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55495406530_f10585d36a_b.jpg"
+              data-photo="10"
+              aria-label="Enlarge photograph 11: A hanging shirt inside a dimly lit room"
+              ><img
+                src="images/frames/55495406530_f10585d36a_b.jpg"
+                alt="A hanging shirt inside a dimly lit room"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 11</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55494036782_8f91514bae_b.jpg"
+              data-photo="11"
+              aria-label="Enlarge photograph 12: Warm sunlight falls across people in a residential lane"
+              ><img
+                src="images/frames/55494036782_8f91514bae_b.jpg"
+                alt="Warm sunlight falls across people in a residential lane"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 12</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019831164_97561930b2_b.jpg"
+              data-photo="12"
+              aria-label="Enlarge photograph 13: A glowing figure inside a dark lantern against a blue sky"
+              ><img
+                src="images/frames/55019831164_97561930b2_b.jpg"
+                alt="A glowing figure inside a dark lantern against a blue sky"
+                width="683"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 13</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019790263_a1e4b36140_b.jpg"
+              data-photo="13"
+              aria-label="Enlarge photograph 14: Hanging circular ornaments against a bright blue sky"
+              ><img
+                src="images/frames/55019790263_a1e4b36140_b.jpg"
+                alt="Hanging circular ornaments against a bright blue sky"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 14</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019882270_d0fd60ed47_b.jpg"
+              data-photo="14"
+              aria-label="Enlarge photograph 15: A performer wearing an ornate golden headpiece"
+              ><img
+                src="images/frames/55019882270_d0fd60ed47_b.jpg"
+                alt="A performer wearing an ornate golden headpiece"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 15</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55018648587_2157726175_b.jpg"
+              data-photo="15"
+              aria-label="Enlarge photograph 16: People beside an outrigger boat in warm sunset light"
+              ><img
+                src="images/frames/55018648587_2157726175_b.jpg"
+                alt="People beside an outrigger boat in warm sunset light"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 16</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019747288_0946be6844_b.jpg"
+              data-photo="16"
+              aria-label="Enlarge photograph 17: A waterfront illuminated by city lights at night"
+              ><img
+                src="images/frames/55019747288_0946be6844_b.jpg"
+                alt="A waterfront illuminated by city lights at night"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 17</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019564886_12c4f83e2e_b.jpg"
+              data-photo="17"
+              aria-label="Enlarge photograph 18: Rows of red votive candles glowing in the dark"
+              ><img
+                src="images/frames/55019564886_12c4f83e2e_b.jpg"
+                alt="Rows of red votive candles glowing in the dark"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 18</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55018684772_83fed20bca_b.jpg"
+              data-photo="18"
+              aria-label="Enlarge photograph 19: A man sits beside containers in a market stall"
+              ><img
+                src="images/frames/55018684772_83fed20bca_b.jpg"
+                alt="A man sits beside containers in a market stall"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 19</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019831214_2db986e39d_b.jpg"
+              data-photo="19"
+              aria-label="Enlarge photograph 20: Orange flowers surrounded by green foliage"
+              ><img
+                src="images/frames/55019831214_2db986e39d_b.jpg"
+                alt="Orange flowers surrounded by green foliage"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 20</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019608466_260405af16_b.jpg"
+              data-photo="20"
+              aria-label="Enlarge photograph 21: A narrow view through a doorway into a sunlit courtyard"
+              ><img
+                src="images/frames/55019608466_260405af16_b.jpg"
+                alt="A narrow view through a doorway into a sunlit courtyard"
+                width="683"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 21</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019831159_0c3c87342a_b.jpg"
+              data-photo="21"
+              aria-label="Enlarge photograph 22: Colorful plastic toys fill a shop display"
+              ><img
+                src="images/frames/55019831159_0c3c87342a_b.jpg"
+                alt="Colorful plastic toys fill a shop display"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 22</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019926420_e353939ec9_b.jpg"
+              data-photo="22"
+              aria-label="Enlarge photograph 23: A person looks back in a busy market, in black and white"
+              ><img
+                src="images/frames/55019926420_e353939ec9_b.jpg"
+                alt="A person looks back in a busy market, in black and white"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption>
+              <span>FRAME 23</span><span>BLACK & WHITE</span>
+            </figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019609351_faa7e9edc9_b.jpg"
+              data-photo="23"
+              aria-label="Enlarge photograph 24: A busy city street under a dramatic evening sky"
+              ><img
+                src="images/frames/55019609351_faa7e9edc9_b.jpg"
+                alt="A busy city street under a dramatic evening sky"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 24</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55018727342_1c973a3c64_b.jpg"
+              data-photo="24"
+              aria-label="Enlarge photograph 25: A man on a motorcycle outside a shuttered storefront"
+              ><img
+                src="images/frames/55018727342_1c973a3c64_b.jpg"
+                alt="A man on a motorcycle outside a shuttered storefront"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 25</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019606561_97c3d7f33c_b.jpg"
+              data-photo="25"
+              aria-label="Enlarge photograph 26: A round lamp glows beside a dark street"
+              ><img
+                src="images/frames/55019606561_97c3d7f33c_b.jpg"
+                alt="A round lamp glows beside a dark street"
+                width="683"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 26</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55019564846_6d17bc5256_b.jpg"
+              data-photo="26"
+              aria-label="Enlarge photograph 27: A white church seen through a dark iron fence"
+              ><img
+                src="images/frames/55019564846_6d17bc5256_b.jpg"
+                alt="A white church seen through a dark iron fence"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption>
+              <span>FRAME 27</span><span>BLACK & WHITE</span>
+            </figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55018684897_445fd4ea70_b.jpg"
+              data-photo="27"
+              aria-label="Enlarge photograph 28: City buildings and traffic in black and white"
+              ><img
+                src="images/frames/55018684897_445fd4ea70_b.jpg"
+                alt="City buildings and traffic in black and white"
+                width="683"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption>
+              <span>FRAME 28</span><span>BLACK & WHITE</span>
+            </figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55043524967_611a4dcc90_b.jpg"
+              data-photo="28"
+              aria-label="Enlarge photograph 29: A balloon seller walks beside a blue waterfront"
+              ><img
+                src="images/frames/55043524967_611a4dcc90_b.jpg"
+                alt="A balloon seller walks beside a blue waterfront"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 29</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55044684869_1a33ef9035_b.jpg"
+              data-photo="29"
+              aria-label="Enlarge photograph 30: People at the waterfront framed by a dark opening"
+              ><img
+                src="images/frames/55044684869_1a33ef9035_b.jpg"
+                alt="People at the waterfront framed by a dark opening"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 30</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55044684914_dc507dddde_b.jpg"
+              data-photo="30"
+              aria-label="Enlarge photograph 31: A beach scene viewed past a blurred foreground figure"
+              ><img
+                src="images/frames/55044684914_dc507dddde_b.jpg"
+                alt="A beach scene viewed past a blurred foreground figure"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 31</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55044685184_893a6b55e6_b.jpg"
+              data-photo="31"
+              aria-label="Enlarge photograph 32: An old television beside a tiled and weathered wall"
+              ><img
+                src="images/frames/55044685184_893a6b55e6_b.jpg"
+                alt="An old television beside a tiled and weathered wall"
+                width="683"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 32</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55044603288_31d34eb1bf_b.jpg"
+              data-photo="32"
+              aria-label="Enlarge photograph 33: A person stands in front of a painted wall with handwritten lettering"
+              ><img
+                src="images/frames/55044603288_31d34eb1bf_b.jpg"
+                alt="A person stands in front of a painted wall with handwritten lettering"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 33</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55043525272_885576db9a_b.jpg"
+              data-photo="33"
+              aria-label="Enlarge photograph 34: A man in a red shirt sits in front of a checkers table"
+              ><img
+                src="images/frames/55043525272_885576db9a_b.jpg"
+                alt="A man in a red shirt sits in front of a checkers table"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 34</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55044421176_b0403f0075_b.jpg"
+              data-photo="34"
+              aria-label="Enlarge photograph 35: A bicycle leans against a weathered wall"
+              ><img
+                src="images/frames/55044421176_b0403f0075_b.jpg"
+                alt="A bicycle leans against a weathered wall"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 35</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55044685484_ca67210eaa_b.jpg"
+              data-photo="35"
+              aria-label="Enlarge photograph 36: A man in a cap walks along a sunny city street"
+              ><img
+                src="images/frames/55044685484_ca67210eaa_b.jpg"
+                alt="A man in a cap walks along a sunny city street"
+                width="1024"
+                height="683"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 36</span><span>IN COLOUR</span></figcaption>
+          </figure>
+          <figure class="frame" data-frame>
+            <a
+              class="frame-button"
+              href="images/frames/55044420416_17be62686f_b.jpg"
+              data-photo="36"
+              aria-label="Enlarge photograph 37: A bright streetlight shines above a dark scene"
+              ><img
+                src="images/frames/55044420416_17be62686f_b.jpg"
+                alt="A bright streetlight shines above a dark scene"
+                width="683"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+              /><span class="frame-open" aria-hidden="true">↗</span></a
+            >
+            <figcaption><span>FRAME 37</span><span>IN COLOUR</span></figcaption>
+          </figure>
+        </div>
+        <div class="gallery-more" hidden>
+          <p id="gallery-status" aria-live="polite">12 of 37 photographs</p>
+          <button type="button" id="show-all">
+            See the full collection <span>+25</span>
+          </button>
+        </div>
+        <noscript
+          ><p class="noscript-note">
+            The full collection is shown above. Select any image to view it at
+            full size.
+          </p></noscript
+        >
+      </section>
+      <section class="interlude" aria-label="A moment in motion">
+        <figure>
+          <img
+            src="images/frames/55495126293_a7f3319ed1_b.jpg"
+            alt="A person flips through the air above the beach at sunset"
+            width="1024"
+            height="683"
+            loading="lazy"
+          />
+          <figcaption>ONE SECOND. A WHOLE STORY.</figcaption>
+        </figure>
+        <p>You don't always<br />get a second <em>look.</em></p>
+      </section>
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="about-label">
+          <span class="eyebrow">THE PERSON BEHIND THE CAMERA</span
+          ><span>BASED IN DUMAGUETE, PH</span>
+        </div>
+        <div class="about-main">
+          <h2 id="about-title">A habit of<br /><em>paying attention.</em></h2>
+          <div class="about-copy">
+            <p>
+              I'm Jake, a photographer, filmmaker, and IT student. I spend a lot
+              of time looking for something interesting in places I already
+              know.
+            </p>
+            <p>
+              A stranger passing through the light. A slightly strange
+              reflection. A scene that only comes together for a second. That's
+              usually where my camera ends up.
+            </p>
+            <p>
+              I work with a Fujifilm X-S20, and move between still photographs
+              and film. What matters to me is making something that feels like
+              being there.
+            </p>
+            <a href="../developer/index.html">I also make things with code ↗</a>
+          </div>
+        </div>
+        <div class="about-note">
+          <span>OBSERVE.</span><span>FEEL SOMETHING.</span
+          ><span>KEEP THE FRAME.</span>
+        </div>
+      </section>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <span class="eyebrow">FOR IDEAS, COLLABORATIONS, OR JUST A HELLO</span
+        ><a class="contact-invitation" href="mailto:cuencajakekevin@gmail.com"
+          ><h2 id="contact-title">
+            Let's make<br /><em>a little something.</em>
+          </h2>
+          <span aria-hidden="true">↗</span></a
+        ><a class="email" href="mailto:cuencajakekevin@gmail.com"
+          >cuencajakekevin@gmail.com ↗</a
+        >
+      </section>
+    </main>
+    <footer class="footer">
+      <a class="brand" href="../index.html">Jake Cuenca</a
+      ><span
+        >© <span data-year>2026</span> · ALL PHOTOGRAPHS BY JAKE CUENCA</span
+      ><a href="#top">Back to the beginning ↑</a>
+    </footer>
+    <dialog
+      class="lightbox"
+      id="lightbox"
+      aria-labelledby="lightbox-caption"
+      aria-describedby="lightbox-count"
+    >
+      <div class="lightbox-top">
+        <span>JAKE CUENCA / SELECTED PHOTOGRAPHS</span
+        ><button
+          type="button"
+          id="close-lightbox"
+          aria-label="Close photograph"
+        >
+          Close ×
+        </button>
+      </div>
+      <div class="lightbox-stage">
+        <button
+          class="photo-nav"
+          id="prev-lightbox"
+          type="button"
+          aria-label="Previous photograph"
+        >
+          ←</button
+        ><img id="lightbox-img" alt="" /><button
+          class="photo-nav"
+          id="next-lightbox"
+          type="button"
+          aria-label="Next photograph"
+        >
+          →
+        </button>
+      </div>
+      <div class="lightbox-bottom" aria-live="polite">
+        <p id="lightbox-caption">Selected photograph</p>
+        <span id="lightbox-count"></span>
+      </div>
+    </dialog>
+  </body>
 </html>
