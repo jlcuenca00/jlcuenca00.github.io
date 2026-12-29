@@ -70,3 +70,18 @@
 Design sources: https://github.com/anthropics/skills/tree/main/skills/frontend-design and https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill.
 
 Validation for this revision: browser checks passed at 320, 390, 768, and 1440px on both original-reference destination pages and the independent credentials page. Confirmed all 37 gallery frames and lightbox Escape behavior; no page overflow or uncaught script errors. Credentials passed automated WCAG A/AA checks at all four widths, including title search, issuer filtering and empty results. Reviewed desktop/mobile screenshots. Protected landing/shared files have no diff.
+
+## 2026-12-30 — Compact content while preserving editorial variation
+
+- The owner identified excessive section/image scale, especially on photography. Their explicit choice is to preserve editorial variation while shrinking images and gaps; do not replace it with a uniform contact sheet.
+- Reviewed Vercel Web Design Guidelines and its bundled rules, wshobson Responsive Design, and UI/UX Pro Max's priority guidance. Apply fluid sizing, content-based section heights, natural image proportions, readable text, keyboard interaction and touch targets; keep the existing visual identity rather than adopt catalog styling. Additional skill research is guidance, not a reason to migrate the vanilla stack to React/Next.js.
+- Root causes: photography's 100svh hero, 90svh about, 76svh contact, large viewport-based padding, 8/12 and 12/12 image spans, plus full-width landscape defaults on phones. Developer also has large poster minimum heights and section spacing.
+- Reduce hero/heading scale and section padding without scaling the whole document or shrinking body text. Gallery retains 12-column editorial spans on desktop and six underlying tracks on phones: landscape, featured, and portrait images have different compact spans. Keep uncropped natural image ratios and the existing full-image lightbox.
+- Preserve all 37 photos, all original interactions, the dedicated searchable credentials page, the split landing, and shared assets. Make changes within the existing page-scoped refinement files; use explicit specificity to override late legacy layout layers without adding another stylesheet.
+- Sources: https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines ; https://github.com/wshobson/agents/tree/main/plugins/ui-design/skills/responsive-design ; https://github.com/nextlevelbuilder/ui-ux-pro-max-skill .
+- Browser inspection also found a chapter heading reserving 48–74vh before the photo collection. Remove that minimum height and its oversized decorative index numeral; retain a compact section heading so images appear sooner.
+- Keep the existing Index view distinct from the editorial default. Remove scroll-reveal opacity delays from gallery frames so compact browsing never produces blank tiles while waiting for old large-section animation thresholds.
+
+- Measurement with all gallery images loaded: at 390px wide, editorial gallery height decreased from 8,717px to 3,400px (about 61%); at 1440px, from 13,849px to 7,556px (about 45%). These compare the same 37 photographs with their natural proportions, not removed content. Reviewed phone/desktop screenshots and checked overflow at 320, 390, 768 and 1440px.
+
+- Final regression checks passed for developer, photography and credentials at 320, 390, 768 and 1440px: no horizontal overflow or script exceptions; editorial/index switching, visible thumbnails, 37 images, full-image viewer, Escape, credentials links/search/filter/empty results, and the credential-page automated accessibility checks. Landing/shared files remain untouched.

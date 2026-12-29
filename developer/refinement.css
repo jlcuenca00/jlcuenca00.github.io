@@ -87,3 +87,26 @@ body.dev-page .credential-door > a:focus-visible {
     min-width: 0;
   }
 }
+
+/* Compact the existing compositions; keep readable text and the original identity. */
+body.dev-page .scene { min-height: 0 !important; padding-top: 48px !important; padding-bottom: 48px !important; }
+body.dev-page .hero { min-height: 0 !important; padding-top: 96px !important; padding-bottom: 32px !important; }
+body.dev-page .hero-poster { min-height: clamp(320px, 46svh, 450px) !important; }
+body.dev-page .direction-head,
+body.dev-page .section-head { margin-bottom: 32px; }
+body.dev-page .direction-head h2,
+body.dev-page .section-head h2 { font-size: clamp(30px, 4.2vw, 60px) !important; line-height: 1.06; }
+body.dev-page .profile-manifesto h3 { font-size: clamp(28px, 3.5vw, 48px); }
+body.dev-page .credential-door { padding-top: 48px; padding-bottom: 48px; }
+body.dev-page .credential-door h2 { font-size: clamp(30px, 3.6vw, 48px); }
+body.dev-page .contact-glow { min-height: 0 !important; padding-top: 32px; padding-bottom: 32px; }
+body.dev-page .contact-v2__hero h2 { font-size: clamp(36px, 5vw, 72px) !important; }
+@media(max-width:800px) {
+  body.dev-page .scene { padding-top: 36px !important; padding-bottom: 36px !important; }
+  body.dev-page .hero { padding-top: 88px !important; padding-bottom: 28px !important; }
+  body.dev-page .hero-poster { min-height: 320px !important; }
+  body.dev-page .hero-face h1, body.dev-page .hero-face h2 { font-size: clamp(38px, 12vw, 76px) !important; }
+}
+
+body.dev-page .profile-spread { padding-top: 24px !important; padding-bottom: 24px !important; }
+body.dev-page .contact-v2__hero, body.dev-page .contact-v2__actions { min-height: 0 !important; }

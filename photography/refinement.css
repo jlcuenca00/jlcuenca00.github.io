@@ -52,3 +52,74 @@
     padding-bottom: 48px;
   }
 }
+
+/* Compact editorial rhythm: keep orientation and hierarchy without full-screen blocks. */
+.photography-page .creator-hero {
+  min-height: clamp(360px, 58svh, 560px);
+  padding-top: 100px;
+  padding-bottom: 28px;
+}
+.photography-page .creator-hero__title { padding: 20px 0; }
+.photography-page .creator-hero h1 { font-size: clamp(48px, 7vw, 96px); }
+.photography-page .creator-intro,
+.photography-page .selected-work,
+.photography-page .creator-about,
+.photography-page .creator-contact {
+  min-height: 0 !important;
+  padding-top: clamp(36px, 4vw, 60px) !important;
+  padding-bottom: clamp(36px, 4vw, 60px) !important;
+}
+.photography-page .intro-statement p { font-size: clamp(22px, 2.5vw, 34px); max-width: 44ch; }
+.photography-page .creator-section-head { margin-bottom: 28px; }
+.photography-page .creator-section-head h2,
+.photography-page .creator-about h2,
+.photography-page .creator-contact h2 { font-size: clamp(30px, 4vw, 58px); line-height: 1.05; }
+.photography-page #photo-container {
+  grid-template-columns: repeat(12, minmax(0, 1fr)) !important;
+  gap: clamp(8px, 1vw, 14px) !important;
+  align-items: start;
+}
+.photography-page #photo-container .gallery-frame { grid-column: span 4 !important; }
+.photography-page #photo-container .gallery-frame--wide,
+.photography-page #photo-container .gallery-frame--full { grid-column: span 6 !important; }
+.photography-page #photo-container .gallery-frame--portrait { grid-column: span 3 !important; }
+.photography-page #photo-container .gallery-frame--portrait:nth-child(5n + 2) { grid-column: span 4 !important; }
+.photography-page #photo-container .gallery-frame img { height: auto !important; object-fit: contain !important; }
+@media(max-width:700px) {
+  .photography-page .creator-hero { min-height: clamp(330px, 58svh, 450px); padding-top: 88px; }
+  .photography-page .creator-hero h1 { font-size: clamp(42px, 10vw, 65px); }
+  .photography-page .creator-hero__foot { gap: 18px; }
+  .photography-page #photo-container { grid-template-columns: repeat(6, minmax(0, 1fr)) !important; }
+  .photography-page #photo-container .gallery-frame { grid-column: span 3 !important; }
+  .photography-page #photo-container .gallery-frame--wide,
+  .photography-page #photo-container .gallery-frame--full { grid-column: span 4 !important; }
+  .photography-page #photo-container .gallery-frame--portrait,
+  .photography-page #photo-container .gallery-frame--portrait:nth-child(5n + 2) { grid-column: span 2 !important; }
+}
+/* The old chapter title itself reserved 48–74vh before any photographs. */
+body.photography-page .selected-work .creator-section-head {
+  min-height: 0 !important;
+  height: auto !important;
+  padding: 0 0 24px !important;
+  margin: 0 0 24px !important;
+  align-items: end;
+}
+body.photography-page .selected-work .creator-section-head::after { content: none !important; }
+body.photography-page .selected-work .creator-section-head h2 {
+  font-size: clamp(24px, 4vw, 52px) !important;
+  line-height: 1.08 !important;
+  white-space: normal !important;
+}
+/* Dense browsing must not wait on large-section scroll-reveal thresholds. */
+body.photography-page #photo-container .gallery-frame { opacity: 1 !important; transform: none !important; }
+body.photography-page #photo-container .gallery-frame img { opacity: 1 !important; }
+/* Keep the existing Index control useful alongside the editorial default. */
+body.photography-page.creator-index-mode #photo-container { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; }
+body.photography-page.creator-index-mode #photo-container .gallery-frame { grid-column: span 1 !important; aspect-ratio: 4/3 !important; }
+body.photography-page.creator-index-mode #photo-container .gallery-frame img { height: 100% !important; object-fit: contain !important; }
+@media(max-width:700px) {
+  body.photography-page.creator-index-mode #photo-container { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+}
+body.photography-page .selected-work .creator-section-head { display: flex !important; flex-wrap: wrap; justify-content: space-between; gap: 16px !important; }
+body.photography-page .creator-view-modes { margin-top: 0; }
+body.photography-page .creator-view-modes button { min-height: 44px; min-width: 44px; padding: 0 4px; }

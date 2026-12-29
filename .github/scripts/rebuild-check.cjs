@@ -56,6 +56,13 @@ const AxeBuilder = require("@axe-core/playwright").default;
         }
         if (route === "photography/") {
           assert.equal(await page.locator(".gallery-frame").count(), 37);
+          assert.ok(await page.locator('.gallery-frame').first().evaluate(el => el.getBoundingClientRect().width < innerWidth * .8), 'Editorial thumbnails must leave room for adjacent work');
+          assert.ok(await page.locator('.creator-hero').evaluate(el => el.getBoundingClientRect().height < innerHeight * .8), 'Photography opening must not force a full-screen section');
+          assert.equal(await page.locator('.gallery-frame').first().evaluate(el=>getComputedStyle(el).opacity), '1');
+          await page.locator('[data-gallery-mode="index"]').click();
+          assert.equal(await page.locator('body').evaluate(el=>el.classList.contains('creator-index-mode')),true);
+          await page.locator('[data-gallery-mode="exhibition"]').click();
+          assert.equal(await page.locator('body').evaluate(el=>el.classList.contains('creator-index-mode')),false);
           await page.locator(".gallery-frame").first().click();
           assert.equal(
             await page.locator("#lightbox").getAttribute("aria-hidden"),
