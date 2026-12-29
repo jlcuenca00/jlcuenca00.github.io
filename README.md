@@ -3,7 +3,7 @@
 A static GitHub Pages portfolio with an unchanged split landing and two destination pages.
 
 - [Developer](https://jlcuenca00.github.io/developer/): original black/red, bold-type design, projects, profile, capabilities, education, résumé, and contact.
-- [Photography](https://jlcuenca00.github.io/photography/): original black/blue image-led design and all 37 original photographs, with keyboard-accessible lightbox.
+- [Photography](https://jlcuenca00.github.io/photography/): original black/blue image-led design and 30 landscape photographs, with uniformly sized thumbnails and a keyboard-accessible lightbox.
 - [Certificates and badges](https://jlcuenca00.github.io/developer/credentials/): separate searchable collection. The portfolio links to it in a new tab.
 
 The December 30 revision uses the pre-rebuild design as its reference, replacing the rejected cream/serif treatment. Page-specific `refinement.css` files hold the scoped refinements. Historical page scripts remain compatible; the landing page and shared files are untouched. See DECISIONS.md for the rationale and design-skill sources.

@@ -13,37 +13,219 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 const photos = [
-    { src: "images/frames/55019831164_97561930b2_b.jpg", alt: "Selected photograph 01" },
-    { src: "images/frames/55019790263_a1e4b36140_b.jpg", alt: "Selected photograph 02" },
-    { src: "images/frames/55019882270_d0fd60ed47_b.jpg", alt: "Selected photograph 03" },
-    { src: "images/frames/55018648587_2157726175_b.jpg", alt: "Selected photograph 04" },
-    { src: "images/frames/55019747288_0946be6844_b.jpg", alt: "Selected photograph 05" },
-    { src: "images/frames/55019564886_12c4f83e2e_b.jpg", alt: "Selected photograph 06" },
-    { src: "images/frames/55018684772_83fed20bca_b.jpg", alt: "Selected photograph 07" },
-    { src: "images/frames/55019831214_2db986e39d_b.jpg", alt: "Selected photograph 08" },
-    { src: "images/frames/55019608466_260405af16_b.jpg", alt: "Selected photograph 09" },
-    { src: "images/frames/55019831159_0c3c87342a_b.jpg", alt: "Selected photograph 10" },
-    { src: "images/frames/55019926420_e353939ec9_b.jpg", alt: "Selected photograph 11" },
-    { src: "images/frames/55019609351_faa7e9edc9_b.jpg", alt: "Selected photograph 12" },
-    { src: "images/frames/55018727342_1c973a3c64_b.jpg", alt: "Selected photograph 13" },
-    { src: "images/frames/55019606561_97c3d7f33c_b.jpg", alt: "Selected photograph 14" },
-    { src: "images/frames/55019564846_6d17bc5256_b.jpg", alt: "Selected photograph 15" },
-    { src: "images/frames/55018684897_445fd4ea70_b.jpg", alt: "Selected photograph 16" },
-    { src: "images/frames/55043524967_611a4dcc90_b.jpg", alt: "Selected photograph 17" },
-    { src: "images/frames/55044684869_1a33ef9035_b.jpg", alt: "Selected photograph 18" },
-    { src: "images/frames/55044684914_dc507dddde_b.jpg", alt: "Selected photograph 19" },
-    { src: "images/frames/55044685184_893a6b55e6_b.jpg", alt: "Lonely television street photograph" },
-    { src: "images/frames/55044603288_31d34eb1bf_b.jpg", alt: "Bawal umihi street photograph" },
-    { src: "images/frames/55043525272_885576db9a_b.jpg", alt: "Checkers street photograph" },
-    { src: "images/frames/55044421176_b0403f0075_b.jpg", alt: "Time bike street photograph" },
-    { src: "images/frames/55044685484_ca67210eaa_b.jpg", alt: "DMW street photograph" },
-    { src: "images/frames/55044420416_17be62686f_b.jpg", alt: "Ghosted street photograph" },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495191254_1c1f1db4fa_b.jpg",
+        "alt": "A red-shirted onlooker watches a ferry and a swimmer at sea",
+        "src": "images/frames/55495191254_1c1f1db4fa_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495190944_b5dd7214de_b.jpg",
+        "alt": "A person floats in rippling water, photographed in black and white",
+        "src": "images/frames/55495190944_b5dd7214de_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495408135_62d5f3a6c7_b.jpg",
+        "alt": "A person carrying a bicycle walks along a rural path",
+        "src": "images/frames/55495408135_62d5f3a6c7_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495407480_0a369cb2ee_b.jpg",
+        "alt": "A colorful shirt hangs above a city street",
+        "src": "images/frames/55495407480_0a369cb2ee_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495126778_200d85f0b1_b.jpg",
+        "alt": "A seated man beside steps, photographed in black and white",
+        "src": "images/frames/55495126778_200d85f0b1_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495187199_5527b08580_b.jpg",
+        "alt": "A car beneath silhouetted hills and an orange sunset",
+        "src": "images/frames/55495187199_5527b08580_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495126293_a7f3319ed1_b.jpg",
+        "alt": "A person flips through the air above the beach at sunset",
+        "src": "images/frames/55495126293_a7f3319ed1_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495187004_91453bb1b6_b.jpg",
+        "alt": "A Coca-Cola sign catches the light against a dark storefront",
+        "src": "images/frames/55495187004_91453bb1b6_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495012911_071a48561d_b.jpg",
+        "alt": "A distant figure stands beneath bright floodlights at night",
+        "src": "images/frames/55495012911_071a48561d_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55495406530_f10585d36a_b.jpg",
+        "alt": "A hanging shirt inside a dimly lit room",
+        "src": "images/frames/55495406530_f10585d36a_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55494036782_8f91514bae_b.jpg",
+        "alt": "Warm sunlight falls across people in a residential lane",
+        "src": "images/frames/55494036782_8f91514bae_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55019790263_a1e4b36140_b.jpg",
+        "alt": "Hanging circular ornaments against a bright blue sky",
+        "src": "images/frames/55019790263_a1e4b36140_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55019882270_d0fd60ed47_b.jpg",
+        "alt": "A performer wearing an ornate golden headpiece",
+        "src": "images/frames/55019882270_d0fd60ed47_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55018648587_2157726175_b.jpg",
+        "alt": "People beside an outrigger boat in warm sunset light",
+        "src": "images/frames/55018648587_2157726175_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55019747288_0946be6844_b.jpg",
+        "alt": "A waterfront illuminated by city lights at night",
+        "src": "images/frames/55019747288_0946be6844_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55019564886_12c4f83e2e_b.jpg",
+        "alt": "Rows of red votive candles glowing in the dark",
+        "src": "images/frames/55019564886_12c4f83e2e_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55018684772_83fed20bca_b.jpg",
+        "alt": "A man sits beside containers in a market stall",
+        "src": "images/frames/55018684772_83fed20bca_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55019831214_2db986e39d_b.jpg",
+        "alt": "Orange flowers surrounded by green foliage",
+        "src": "images/frames/55019831214_2db986e39d_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55019831159_0c3c87342a_b.jpg",
+        "alt": "Colorful plastic toys fill a shop display",
+        "src": "images/frames/55019831159_0c3c87342a_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55019926420_e353939ec9_b.jpg",
+        "alt": "A person looks back in a busy market, in black and white",
+        "src": "images/frames/55019926420_e353939ec9_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55019609351_faa7e9edc9_b.jpg",
+        "alt": "A busy city street under a dramatic evening sky",
+        "src": "images/frames/55019609351_faa7e9edc9_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55018727342_1c973a3c64_b.jpg",
+        "alt": "A man on a motorcycle outside a shuttered storefront",
+        "src": "images/frames/55018727342_1c973a3c64_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55019564846_6d17bc5256_b.jpg",
+        "alt": "A white church seen through a dark iron fence",
+        "src": "images/frames/55019564846_6d17bc5256_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55043524967_611a4dcc90_b.jpg",
+        "alt": "A balloon seller walks beside a blue waterfront",
+        "src": "images/frames/55043524967_611a4dcc90_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55044684869_1a33ef9035_b.jpg",
+        "alt": "People at the waterfront framed by a dark opening",
+        "src": "images/frames/55044684869_1a33ef9035_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55044684914_dc507dddde_b.jpg",
+        "alt": "A beach scene viewed past a blurred foreground figure",
+        "src": "images/frames/55044684914_dc507dddde_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55044603288_31d34eb1bf_b.jpg",
+        "alt": "A person stands in front of a painted wall with handwritten lettering",
+        "src": "images/frames/55044603288_31d34eb1bf_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55043525272_885576db9a_b.jpg",
+        "alt": "A man in a red shirt sits in front of a checkers table",
+        "src": "images/frames/55043525272_885576db9a_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55044421176_b0403f0075_b.jpg",
+        "alt": "A bicycle leans against a weathered wall",
+        "src": "images/frames/55044421176_b0403f0075_b.jpg",
+        "width": 1024,
+        "height": 683
+    },
+    {
+        "remote": "https://live.staticflickr.com/65535/55044685484_ca67210eaa_b.jpg",
+        "alt": "A man in a cap walks along a sunny city street",
+        "src": "images/frames/55044685484_ca67210eaa_b.jpg",
+        "width": 1024,
+        "height": 683
+    }
 ];
 
-const layoutPattern = [
-    "wide", "tall", "", "", "wide", "", "", "full", "tall", "", "", "wide",
-    "", "", "wide", "full", "", "tall", "", "", "wide", "", "", "wide", "full",
-];
+const layoutPattern = [];
 
 let activeIndex = 0;
 let lastFocusedElement = null;
@@ -69,6 +251,8 @@ function renderGallery() {
         image.alt = photo.alt;
         image.loading = index < 3 ? "eager" : "lazy";
         image.decoding = "async";
+        image.width = photo.width;
+        image.height = photo.height;
 
         button.appendChild(image);
         fragment.appendChild(button);

@@ -14,8 +14,9 @@
   <script src="script.js?v=20260831-polish2" defer></script>
   <script src="director.js?v=20260904-4" defer></script>
   <script src="project-links.js?v=20260904-1" defer></script>
-  <link rel="stylesheet" href="refinement.css?v=20261230-compact" />
-<script src="refinement.js?v=20261230" defer></script></head>
+  <link rel="stylesheet" href="refinement.css?v=20261230-uniform" />
+<script src="refinement.js?v=20261230" defer></script><link rel="stylesheet" href="../portfolio-chrome.css?v=20261230-uniform" />
+</head>
 <body class="dev-page">
   <div class="intro-loader" id="introLoader" aria-hidden="true">
     <span>J/C</span><i></i><strong>FRONTEND / SYSTEMS</strong>
@@ -25,19 +26,7 @@
   <div class="grain" aria-hidden="true"></div>
   <div class="page-progress" aria-hidden="true"><i id="pageProgress"></i></div>
 
-  <nav class="site-nav" id="siteNav" aria-label="Developer portfolio navigation">
-    <a class="brand" href="../index.html" aria-label="Portfolio landing page"><strong>J/C</strong><span>F/E + SYSTEMS</span></a>
-    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
-    <div class="nav-links" id="navLinks">
-      <a href="#work">WORK</a>
-      <a href="#profile">PROFILE</a>
-      <a href="#capabilities">TOOLS</a>
-      <a href="#history">HISTORY</a>
-      <a href="credentials/" target="_blank" rel="noopener noreferrer">CERTS ↗</a>
-      <a href="#contact">CONTACT</a>
-      <a class="creator-link" href="../photography/index.html" data-world-link data-cursor="ENTER">CREATOR ↗</a>
-    </div>
-  </nav>
+  <header class="portfolio-header"><a class="portfolio-brand" href="../index.html" aria-label="J/C Jake Cuenca — portfolio landing"><strong>J/C</strong><span>Jake Cuenca</span></a><span class="portfolio-role">Developer</span><nav class="portfolio-nav" aria-label="Portfolio navigation"><a href="#work">Work</a><a href="#profile">About</a><a href="#contact">Contact</a><a href="../developer/" aria-current="page">Developer</a><a href="../photography/" >Photography</a></nav></header>
 
   <main>
     <section class="hero scene" id="top" data-signal="hero">
@@ -283,11 +272,7 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <span>JAKE CUENCA / DEVELOPER</span>
-    <span>© <span data-current-year>2026</span></span>
-    <a href="#top">BACK TO TOP ↑</a>
-  </footer>
+  <footer class="portfolio-footer"><a href="../index.html">Jake Cuenca</a><span>© <span data-current-year>2026</span></span><nav aria-label="Footer navigation"><a href="../developer/credentials/" target="_blank" rel="noopener noreferrer">Credentials</a><a href="../developer/resume.pdf" target="_blank" rel="noopener noreferrer">Résumé</a><a href="#top">Back to top ↑</a></nav></footer>
 
   <div class="cursor" id="cursor" aria-hidden="true"><span></span><i id="cursorLabel">VIEW</i></div>
   <div class="world-transition" id="worldTransition" aria-hidden="true"></div>

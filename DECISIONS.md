@@ -87,3 +87,13 @@ Validation for this revision: browser checks passed at 320, 390, 768, and 1440px
 - Final regression checks passed for developer, photography and credentials at 320, 390, 768 and 1440px: no horizontal overflow or script exceptions; editorial/index switching, visible thumbnails, 37 images, full-image viewer, Escape, credentials links/search/filter/empty results, and the credential-page automated accessibility checks. Landing/shared files remain untouched.
 
 - Bump the refinement stylesheet query version on both destination pages so repeat visitors receive the compact styles immediately after deployment.
+
+## 2026-12-30 — Uniform landscapes and shared navigation/footer
+
+- Owner supersedes the editorial variation request: show only landscape-oriented photographs and make every landscape tile the same size. Classify from verified local image dimensions: 30 landscape, seven portrait, zero square. Exclude the seven portraits from the gallery and lightbox; retain their original files/provenance as archived assets.
+- Replace the active photo array with the 30 landscape entries in the existing collection order, using inspected dimensions and descriptive alt text. Stop loading the old gallery-additions script so it cannot reintroduce removed photographs.
+- Uniform 3:2 thumbnail frames, three columns on desktop and two on phones; Index view remains a denser desktop option. Thumbnails may crop the slight ratio differences; the lightbox continues showing complete originals.
+- Use one shared header/footer stylesheet and matching semantic markup on developer and photography. Same brand, navigation structure, type, spacing and footer destinations; each page keeps its own in-page targets and current-page indicator. Navigation stays visible on narrow screens without a JS menu. Preserve credentials and résumé access in both footers.
+- Update modal background isolation to include the new shared header/footer. Keep landing page untouched and do not load the shared stylesheet there.
+
+- Validation: passed browser checks at 320, 390, 768 and 1440px for developer, photography and credentials. Verified identical landscape tile bounds, all 30 images loaded with landscape natural dimensions, header presence/height, lightbox open/Escape, view switching and credential search/filter behavior. Reviewed mobile screenshots. No script exceptions or horizontal overflow; landing/shared assets unchanged.

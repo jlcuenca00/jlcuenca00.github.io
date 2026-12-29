@@ -28,9 +28,9 @@
             if (caption) caption.setAttribute('aria-live', 'polite');
 
             const pageRegions = [
-                document.querySelector('.creator-nav'),
+                document.querySelector('.portfolio-header'),
                 document.querySelector('main'),
-                document.querySelector('.creator-footer')
+                document.querySelector('.portfolio-footer')
             ].filter(Boolean);
 
             const syncDialogIsolation = () => {

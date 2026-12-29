@@ -20,6 +20,11 @@ const AxeBuilder = require("@axe-core/playwright").default;
           waitUntil: "networkidle",
         });
         assert.deepEqual(errors, []);
+        if(route!=='developer/credentials/'){
+          assert.equal(await page.locator('.portfolio-header').count(),1);
+          assert.equal(await page.locator('.portfolio-footer').count(),1);
+          assert.equal(await page.locator('.portfolio-nav a').count(),5);
+        }
         assert.ok(
           await page.evaluate(
             () => document.documentElement.scrollWidth <= innerWidth + 1,
@@ -55,7 +60,10 @@ const AxeBuilder = require("@axe-core/playwright").default;
           assert.equal(await page.locator(".certificate-card").count(), 0);
         }
         if (route === "photography/") {
-          assert.equal(await page.locator(".gallery-frame").count(), 37);
+          assert.equal(await page.locator(".gallery-frame").count(), 30);
+          const sizes = await page.locator('.gallery-frame').evaluateAll(nodes=>nodes.map(el=>{const r=el.getBoundingClientRect();return [Math.round(r.width),Math.round(r.height)]}));
+          assert.equal(new Set(sizes.map(JSON.stringify)).size,1,'Landscape tiles must have equal dimensions');
+          assert.ok(await page.locator('.gallery-frame img').evaluateAll(images=>images.every(img=>Number(img.getAttribute('width'))>Number(img.getAttribute('height')))), 'Only landscape photos are published');
           assert.ok(await page.locator('.gallery-frame').first().evaluate(el => el.getBoundingClientRect().width < innerWidth * .8), 'Editorial thumbnails must leave room for adjacent work');
           assert.ok(await page.locator('.creator-hero').evaluate(el => el.getBoundingClientRect().height < innerHeight * .8), 'Photography opening must not force a full-screen section');
           assert.equal(await page.locator('.gallery-frame').first().evaluate(el=>getComputedStyle(el).opacity), '1');
