@@ -49,3 +49,10 @@
 - The original whole-site axe audit identifies pre-existing `label-content-name-mismatch` findings on the landing's two path links. Leave these documented and unchanged under the explicit landing-preservation requirement; do not weaken the existing audit.
 - Add a dedicated pull-request/push workflow for rebuilt-page checks while preserving the original whole-site audit and its findings.
 - Save this rebuild on a review branch and open a pull request. Keep production unchanged until the rebuild is reviewed.
+
+## 2026-12-30 — Publish portfolio iterations for live review
+
+- The owner explicitly authorized publishing this rebuild and subsequent requested portfolio changes after validation, so they can review the live site and request the next revision.
+- Use the existing GitHub Pages deployment. Do not pause at a draft pull request or request separate publishing approval for routine portfolio iterations covered by this authorization.
+- Continue preserving the split landing page unless the owner explicitly changes that scope. Maintain this decision log and check changes before publishing.
+- The rebuild's dedicated GitHub Actions browser checks passed on commit `1e494c6e66415edc204a94f5c05473d2f0f7eebc` before publication.
