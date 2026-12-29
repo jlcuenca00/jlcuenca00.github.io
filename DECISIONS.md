@@ -14,3 +14,45 @@
 - Preserve the issuer-displayed recipient name, Jake Kevin, and issue date, 18 December 2026. Identify it as a completion badge and retain the course’s beta designation.
 - Reuse the existing card layout and safe new-tab verification links.
 - Validation: read the verified completion badge on Claude Academy; checked the unique card insertion, both official URLs, accessible label, and new-tab link attributes. Existing credential cards are preserved.
+
+## 2026-12-29 — Rebuild Developer and Photography; preserve the landing
+
+### Scope and architecture
+
+- Preserve `index.html`, `landing-style.css`, `landing-script.js`, `accessibility.css`, shared `assets/`, and `fonts/` byte-for-byte. The original split entry point, links, and behavior stay intact.
+- Rebuild only the two destination pages. Replace their accumulated CSS/JavaScript override chains with one stylesheet and one deferred script per page. Remove superseded page-specific patches to prevent late DOM rewrites and cascade conflicts.
+- Keep static HTML/CSS/JavaScript and existing GitHub Pages routes. No framework migration, build pipeline, or new runtime dependency.
+
+### Developer
+
+- Choose a paper-colored, typography-led layout with burnt-orange accents, large project previews, a readable profile, compact tools and credential sections, and direct résumé/contact actions.
+- Showcase Money Tracker, Fourfold, and Wordspace. Verify Money Tracker's current repository README before describing its Android beta, offline storage, wallets, and budgets. Use illustrative artwork for Money Tracker rather than implying a fabricated app screen is a screenshot.
+- Remove government-system deployment links and screenshots from the visible showcase. Do not modify or newly publish underlying government project materials; historical assets already in this repository remain unchanged.
+- Preserve the existing résumé, certificate PDFs, and official verification URLs. Display all ten credentials, including the two Cisco entries previously inserted by a legacy script.
+- Keep education readable and retain earlier education in a native disclosure. Remove decorative node selectors, custom cursors, continuous canvas loops, and placeholder-heavy layouts.
+
+### Photography
+
+- Choose a separate warm-charcoal/cream/burgundy visual identity, serif typography, full-proportion gallery images, and staggered editorial spacing.
+- Preserve all 37 existing Flickr photographs. Download the same existing image URLs into `photography/images/frames/`; record their provenance, dimensions, and visually checked alt descriptions in `photos.json`. Avoid a third-party gallery script or runtime Flickr dependency.
+- Start with 12 photographs and provide expansion to all 37. Offer editorial/contact-sheet layouts. Use static image links so the full collection remains usable without JavaScript.
+- Use a native modal dialog for full-image viewing, with previous/next wrapping, arrow keys, Escape, focus restoration, and touch swipes. Preserve reduced-motion support and native document scrolling.
+- Remove nonfunctional film cards and unverified equipment listings. Keep filmmaking in the biography without inventing videos, dates, or playable media.
+
+### Validation and delivery
+
+- Passed browser checks at 320, 390, 768, 1440, and 1920 pixels for both rebuilt pages: no horizontal page overflow or uncaught JavaScript errors.
+- Passed automated axe WCAG 2/2.1/2.2 A/AA checks on each rebuilt page at 320 and 1440 pixels, after correcting contact contrast and accessible link names.
+- Passed mobile menu open/close/anchor navigation; gallery layout selection; 12→37→12 expansion; image wrapping at both ends; keyboard close, dialog focus, and focus restoration; reduced-motion styles; and JavaScript-disabled navigation/full-gallery behavior.
+- Reviewed desktop and mobile screenshots. Verified local photographs, résumé, certificates, anchor targets, and the absence of missing local asset references.
+- Confirmed protected landing/shared files have no diff against base commit `2c9793b0706c53bb38e9d848f3c80956faece1d8`.
+- The original whole-site axe audit identifies pre-existing `label-content-name-mismatch` findings on the landing's two path links. Leave these documented and unchanged under the explicit landing-preservation requirement; do not weaken the existing audit.
+- Add a dedicated pull-request/push workflow for rebuilt-page checks while preserving the original whole-site audit and its findings.
+- Save this rebuild on a review branch and open a pull request. Keep production unchanged until the rebuild is reviewed.
+
+## 2026-12-30 — Publish portfolio iterations for live review
+
+- The owner explicitly authorized publishing this rebuild and subsequent requested portfolio changes after validation, so they can review the live site and request the next revision.
+- Use the existing GitHub Pages deployment. Do not pause at a draft pull request or request separate publishing approval for routine portfolio iterations covered by this authorization.
+- Continue preserving the split landing page unless the owner explicitly changes that scope. Maintain this decision log and check changes before publishing.
+- The rebuild's dedicated GitHub Actions browser checks passed on commit `1e494c6e66415edc204a94f5c05473d2f0f7eebc` before publication.
