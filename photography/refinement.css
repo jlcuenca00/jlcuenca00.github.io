@@ -1,0 +1,54 @@
+/* Retain the original image-led, black-and-blue creator identity. */
+.photography-page {
+  --creator-muted: #c2c2c2;
+  --creator-soft: #aaa;
+}
+.photography-page .creator-nav {
+  background: #050505e8;
+  backdrop-filter: blur(12px);
+}
+.photography-page .creator-nav__links a {
+  font-size: 12px;
+  letter-spacing: 0.025em;
+}
+.photography-page .creator-hero__title h1 {
+  letter-spacing: -0.055em;
+  font-style: normal;
+}
+.photography-page .creator-section-head h2 {
+  letter-spacing: -0.045em;
+}
+.photography-page .creator-intro {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.photography-page .intro-statement p {
+  max-width: 27ch;
+  line-height: 1.3;
+}
+.photography-page .gallery-frame {
+  background: #101010;
+}
+.photography-page .gallery-frame img {
+  object-fit: contain;
+  height: 100%;
+  width: 100%;
+  filter: none;
+}
+.photography-page .creator-about__copy p {
+  font-size: 16px;
+  line-height: 1.85;
+  max-width: 60ch;
+}
+@media (max-width: 700px) {
+  .photography-page .creator-nav__links a {
+    font-size: 11px;
+  }
+  .photography-page .creator-nav__links {
+    gap: 13px;
+  }
+  .photography-page .creator-intro {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+}

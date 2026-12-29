@@ -56,3 +56,17 @@
 - Use the existing GitHub Pages deployment. Do not pause at a draft pull request or request separate publishing approval for routine portfolio iterations covered by this authorization.
 - Continue preserving the split landing page unless the owner explicitly changes that scope. Maintain this decision log and check changes before publishing.
 - The rebuild's dedicated GitHub Actions browser checks passed on commit `1e494c6e66415edc204a94f5c05473d2f0f7eebc` before publication.
+
+## 2026-12-30 — Return to the original design direction; separate credentials
+
+- The owner rejected the cream/serif rebuild. Use the earlier pages at `2c9793b0706c53bb38e9d848f3c80956faece1d8` as the design reference: black backgrounds, heavy Archivo typography, red developer and blue creator identities, original project/profile/education compositions. Preserve the split landing exactly.
+- Consulted Anthropic's Frontend Design skill and Leonxlnx's Taste Skill directly from their official repositories. Apply their brief-first approach, restraint, readable type, original imagery, responsive inspection, and clear navigation. The supplied reference takes precedence over generic aesthetic prescriptions or section quotas.
+- Restore the original destination-page layouts and their behavior; refine typography, navigation contrast, and image presentation. Remove the rejected cream palette, serif accents, decorative star, and marketing-style copy. Retain all 37 original photographs as local files.
+- Make certificates and badges the deliberate structural change: a dedicated `/developer/credentials/` page opened in a new tab from the portfolio. Keep the home section a compact doorway rather than an ever-growing certificate wall. Preserve all ten real entries and verification destinations.
+- Add client-side title/issuer search, issuer selection, result counts, and an empty state. Render all credential links statically so the collection works without JavaScript; the search controls appear only when enhanced. Use a repeating list rather than large paper-card facsimiles, so additional credentials do not enlarge the portfolio homepage.
+- Retain prior corrections to nonfunctional film links and outdated equipment claims. The original page design is the reference, not permission to restore misleading content.
+- Publish after checking, under the owner's standing authorization. No change to landing or shared styles/assets.
+
+Design sources: https://github.com/anthropics/skills/tree/main/skills/frontend-design and https://github.com/Leonxlnx/taste-skill/tree/main/skills/taste-skill.
+
+Validation for this revision: browser checks passed at 320, 390, 768, and 1440px on both original-reference destination pages and the independent credentials page. Confirmed all 37 gallery frames and lightbox Escape behavior; no page overflow or uncaught script errors. Credentials passed automated WCAG A/AA checks at all four widths, including title search, issuer filtering and empty results. Reviewed desktop/mobile screenshots. Protected landing/shared files have no diff.

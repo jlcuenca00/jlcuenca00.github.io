@@ -1,0 +1,305 @@
+/* Developer layout v7 — Leadership / Media as institution archive cards. */
+
+.dev-education .leadership-cards {
+    width: min(100%, 92rem);
+    margin: clamp(7rem, 11vw, 11rem) auto 0;
+    display: block;
+    border: 0;
+    background: transparent;
+}
+
+.leadership-cards__intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.42fr);
+    gap: clamp(2rem, 6vw, 7rem);
+    align-items: end;
+    padding-bottom: clamp(2rem, 4vw, 3.2rem);
+    border-bottom: 1px solid rgba(255, 42, 42, 0.34);
+}
+
+.leadership-cards__intro > div > span {
+    display: block;
+    margin-bottom: 0.75rem;
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.6rem;
+    letter-spacing: 0.16em;
+}
+
+.leadership-cards__intro h3 {
+    margin: 0;
+    color: #fff;
+    font-family: var(--font-head);
+    font-size: clamp(2.4rem, 4.4vw, 4.8rem);
+    line-height: 0.9;
+    letter-spacing: -0.05em;
+}
+
+.leadership-cards__intro > p {
+    max-width: 29rem;
+    margin: 0;
+    color: var(--dev-muted);
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    line-height: 1.8;
+}
+
+.leadership-cards__stack {
+    display: grid;
+    gap: clamp(3rem, 5vw, 5rem);
+    padding-top: clamp(3rem, 5vw, 4.5rem);
+}
+
+.institution-card {
+    position: relative;
+    border: 1px solid rgba(255,255,255,0.13);
+    background: linear-gradient(145deg, rgba(255,42,42,0.025), rgba(6,6,6,0.82) 34%, rgba(4,4,4,0.94));
+    overflow: hidden;
+}
+
+.institution-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(255,42,42,0.04), transparent 26%);
+    opacity: 0.6;
+}
+
+.institution-card__head {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    align-items: flex-end;
+    padding: clamp(1.6rem, 3vw, 2.5rem);
+    border-bottom: 1px solid rgba(255,255,255,0.11);
+}
+
+.institution-card__head > div > span,
+.institution-card__range {
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.58rem;
+    letter-spacing: 0.13em;
+}
+
+.institution-card__head h4 {
+    margin: 0.75rem 0 0.5rem;
+    color: #fff;
+    font-family: var(--font-head);
+    font-size: clamp(2rem, 3.4vw, 3.8rem);
+    line-height: 0.9;
+    letter-spacing: -0.045em;
+}
+
+.institution-card__head p {
+    max-width: 40rem;
+    margin: 0;
+    color: rgba(255,255,255,0.45);
+    font-family: var(--font-mono);
+    font-size: 0.66rem;
+    line-height: 1.6;
+}
+
+.institution-card__range {
+    color: rgba(255,255,255,0.42);
+    white-space: nowrap;
+}
+
+.organization-cards {
+    position: relative;
+    z-index: 1;
+    display: grid;
+}
+
+.organization-cards--three {
+    grid-template-columns: 1.08fr 1fr 0.92fr;
+}
+
+.organization-cards--two {
+    grid-template-columns: 1.1fr 0.9fr;
+}
+
+.organization-card {
+    min-width: 0;
+    border-right: 1px solid rgba(255,255,255,0.1);
+    background: rgba(2,2,2,0.12);
+    transition: background 220ms ease;
+}
+
+.organization-card:last-child {
+    border-right: 0;
+}
+
+.organization-card:hover,
+.organization-card:focus-within {
+    background: rgba(255,42,42,0.035);
+}
+
+.organization-card--accent {
+    background: linear-gradient(155deg, rgba(255,42,42,0.045), rgba(2,2,2,0.12) 55%);
+}
+
+.organization-card > header {
+    min-height: clamp(9rem, 15vw, 12rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: clamp(1.4rem, 2.5vw, 2rem);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.organization-card > header > span {
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.54rem;
+    line-height: 1.5;
+    letter-spacing: 0.12em;
+}
+
+.organization-card > header h5 {
+    max-width: 16ch;
+    margin: 0.65rem 0 0;
+    color: #fff;
+    font-family: var(--font-head);
+    font-size: clamp(1.65rem, 2.8vw, 3rem);
+    line-height: 0.94;
+    letter-spacing: -0.04em;
+}
+
+.organization-card--accent > header h5 {
+    font-size: clamp(2rem, 3.3vw, 3.6rem);
+}
+
+.organization-card > header p {
+    max-width: 27rem;
+    margin: 0.7rem 0 0;
+    color: rgba(255,255,255,0.38);
+    font-family: var(--font-mono);
+    font-size: 0.61rem;
+    line-height: 1.55;
+}
+
+.organization-card__roles {
+    display: block;
+}
+
+.organization-role {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1rem 1.5rem;
+    align-items: center;
+    min-height: 5.8rem;
+    padding: 1.2rem clamp(1.4rem, 2.5vw, 2rem);
+    border-bottom: 1px solid rgba(255,255,255,0.085);
+}
+
+.organization-role:last-child {
+    border-bottom: 0;
+}
+
+.organization-role strong {
+    color: #fff;
+    font-family: var(--font-head);
+    font-size: clamp(1.15rem, 1.9vw, 1.9rem);
+    line-height: 1;
+    letter-spacing: -0.025em;
+}
+
+.organization-role > span {
+    color: var(--accent);
+    font-family: var(--font-mono);
+    font-size: 0.56rem;
+    letter-spacing: 0.09em;
+    white-space: nowrap;
+}
+
+.organization-role small {
+    grid-column: 1 / -1;
+    margin-top: -0.25rem;
+    color: rgba(255,255,255,0.34);
+    font-family: var(--font-mono);
+    font-size: 0.59rem;
+    line-height: 1.55;
+}
+
+/* Quiet identity marks, kept behind the archive rather than competing with it. */
+.institution-card--college::before,
+.institution-card--secondary::before {
+    position: absolute;
+    right: 0.02em;
+    bottom: -0.34em;
+    z-index: 0;
+    color: rgba(255,42,42,0.022);
+    font-family: var(--font-head);
+    font-size: clamp(12rem, 22vw, 24rem);
+    line-height: 1;
+    pointer-events: none;
+}
+
+.institution-card--college::before { content: "01"; }
+.institution-card--secondary::before { content: "02"; }
+
+@media (max-width: 1050px) {
+    .leadership-cards__intro {
+        grid-template-columns: 1fr;
+    }
+
+    .organization-cards--three {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .organization-cards--three .organization-card:last-child {
+        grid-column: 1 / -1;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        border-right: 0;
+    }
+}
+
+@media (max-width: 760px) {
+    .institution-card__head {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .organization-cards--three,
+    .organization-cards--two {
+        grid-template-columns: 1fr;
+    }
+
+    .organization-card,
+    .organization-cards--three .organization-card:last-child {
+        grid-column: auto;
+        border-right: 0;
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .organization-card:first-child {
+        border-top: 0;
+    }
+
+    .organization-card > header {
+        min-height: 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .leadership-cards__intro h3 {
+        font-size: clamp(2.4rem, 12vw, 4rem);
+    }
+
+    .institution-card__head h4 {
+        font-size: clamp(2rem, 10vw, 3.1rem);
+    }
+
+    .organization-role {
+        grid-template-columns: 1fr;
+        gap: 0.4rem;
+    }
+
+    .organization-role > span {
+        justify-self: start;
+    }
+}

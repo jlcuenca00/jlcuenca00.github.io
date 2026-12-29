@@ -1,82 +1,19 @@
 # Jake Cuenca — Portfolio
 
-A portfolio with two independent sides, reached through the original split landing page.
+A static GitHub Pages portfolio with an unchanged split landing and two destination pages.
 
-- **[Developer](https://jlcuenca00.github.io/developer/)** — interface design, personal software projects, background, tools, credentials, résumé, and contact.
-- **[Photography](https://jlcuenca00.github.io/photography/)** — 37 original photographs, an editorial gallery, a contact sheet, and a full-screen image viewer.
+- [Developer](https://jlcuenca00.github.io/developer/): original black/red, bold-type design, projects, profile, capabilities, education, résumé, and contact.
+- [Photography](https://jlcuenca00.github.io/photography/): original black/blue image-led design and all 37 original photographs, with keyboard-accessible lightbox.
+- [Certificates and badges](https://jlcuenca00.github.io/developer/credentials/): separate searchable collection. The portfolio links to it in a new tab.
 
-## Design and structure
+The December 30 revision uses the pre-rebuild design as its reference, replacing the rejected cream/serif treatment. Page-specific `refinement.css` files hold the scoped refinements. Historical page scripts remain compatible; the landing page and shared files are untouched. See DECISIONS.md for the rationale and design-skill sources.
 
-The developer side uses a paper-colored background, dark typography, and burnt-orange accents. Money Tracker has illustrative project artwork; Fourfold and Wordspace use existing screenshots of the actual apps. Money Tracker links to its source and is identified as an Android beta.
+## Credentials
 
-The photography side uses warm charcoal, cream, and burgundy, with serif typography and staggered image layouts. All gallery photographs retain their full proportions. The initial collection contains 12 frames; the full collection is available through “See the full collection.” The viewer supports previous/next controls, arrow keys, Escape, and horizontal swipes. A native modal dialog manages focus and isolates background content.
+Add a `.record` article in `developer/credentials/index.html` with its title, issuer, and real credential link. Set `data-issuer` to the issuer name and `data-search` to the lowercase title and issuer. Search, issuer choices, and counts derive from these records automatically. All links render without JavaScript; search and filters are optional enhancements. For local PDF destinations, use `../assets/certificates/filename.pdf`.
 
-The original split landing page and its styles, scripts, shared assets, and fonts are unchanged by the December 2026 rebuild.
+## Run and verify
 
-```text
-index.html                 Original split landing
-landing-style.css          Original landing styles
-landing-script.js          Original landing behavior
-developer/
-  index.html               Developer portfolio and credential links
-  style.css                One self-contained developer stylesheet
-  script.js                Mobile navigation and optional reveal effects
-  resume.pdf               Existing résumé
-  assets/                  Existing portraits, screenshots, and certificate PDFs
-photography/
-  index.html               Static gallery markup and native viewer dialog
-  style.css                One self-contained photography stylesheet
-  script.js                Gallery controls and modal behavior
-  photos.json              Photograph provenance, alt text, and dimensions
-  images/frames/           Local copies of the 37 existing Flickr photographs
-DECISIONS.md               Design and implementation decisions
-.github/scripts/
-  accessibility-audit.cjs   Existing audit of all three pages
-  rebuild-check.cjs        Rebuilt-page accessibility and interaction checks
-```
+No build step is required. Serve the repository with `python3 -m http.server 4173`. For browser checks, install `playwright` and `@axe-core/playwright`, then install Chromium using `npx playwright install chromium`. Run `node .github/scripts/rebuild-check.cjs` while the server is running. The dedicated workflow runs these checks on relevant pushes. The original whole-site accessibility audit remains separate.
 
-The old developer and photography override layers are removed. Neither rebuilt page loads shared legacy page scripts or styles. The landing page continues to use its original files.
-
-## Content
-
-Selected projects: **Money Tracker**, **Fourfold**, and **Wordspace**. Public government-system screenshots and deployment links are not featured in the rebuilt showcase. Historical assets remain in Git history and the existing asset directory.
-
-The existing résumé, original certificate PDFs, and issuer verification links remain available. Ten credential entries cover Simplilearn, freeCodeCamp, Cisco Networking Academy, Google Skills, and Claude Academy. The Google and Claude awards retain their course/completion badge descriptions.
-
-The photography page uses existing images rather than stock or generated work. Their original Flickr URLs are recorded in `photography/photos.json`. The page serves the photographs locally, without Flickr scripts or runtime requests to Flickr. The static HTML is authoritative for gallery display; if photographs change, update both the HTML and provenance manifest.
-
-Film work is mentioned in the biography. The old placeholder film cards are removed because they had no playable media or confirmed destinations.
-
-## Local development
-
-No framework, build step, or runtime package installation is required. Serve the repository as a static site:
-
-```sh
-python3 -m http.server 4173
-```
-
-Open `http://localhost:4173/`. Direct `/developer/` and `/photography/` paths also work on GitHub Pages.
-
-Fonts are requested from Google Fonts, with system fallbacks. Gallery content, project links, résumé, and credentials are present in the HTML. With JavaScript disabled, navigation remains visible, the entire photo collection is displayed, and image links open the full-size files.
-
-## Validation
-
-Install the optional browser-audit tools and Chromium:
-
-```sh
-npm install --no-save playwright @axe-core/playwright
-npx playwright install chromium
-```
-
-With the static server running:
-
-```sh
-node .github/scripts/rebuild-check.cjs
-node .github/scripts/accessibility-audit.cjs
-```
-
-A dedicated GitHub Actions workflow runs the rebuilt-page checks on pull requests and relevant main-branch pushes.
-
-The rebuild checks cover both new pages at 320, 390, 768, 1440, and 1920 pixels; automated WCAG checks at 320 and 1440; mobile navigation; collection expansion; layout selection; viewer wrapping; keyboard close and focus restoration; reduced motion; and JavaScript-disabled behavior.
-
-The original whole-site audit also includes the untouched landing page. Its pre-existing `label-content-name-mismatch` findings on the two path links are recorded in the decision log and deliberately not repaired as part of this rebuild. Automated checks do not replace manual accessibility review.
+The résumé and certificate PDFs stay in `developer/`; photographs are local under `photography/images/frames/`, with source provenance in `photos.json`.
