@@ -85,3 +85,5 @@ Validation for this revision: browser checks passed at 320, 390, 768, and 1440px
 - Measurement with all gallery images loaded: at 390px wide, editorial gallery height decreased from 8,717px to 3,400px (about 61%); at 1440px, from 13,849px to 7,556px (about 45%). These compare the same 37 photographs with their natural proportions, not removed content. Reviewed phone/desktop screenshots and checked overflow at 320, 390, 768 and 1440px.
 
 - Final regression checks passed for developer, photography and credentials at 320, 390, 768 and 1440px: no horizontal overflow or script exceptions; editorial/index switching, visible thumbnails, 37 images, full-image viewer, Escape, credentials links/search/filter/empty results, and the credential-page automated accessibility checks. Landing/shared files remain untouched.
+
+- Bump the refinement stylesheet query version on both destination pages so repeat visitors receive the compact styles immediately after deployment.
