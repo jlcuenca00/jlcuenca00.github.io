@@ -24,16 +24,19 @@ const AxeBuilder = require("@axe-core/playwright").default;
         if(route!=='developer/credentials/'){
           assert.equal(await page.locator('.portfolio-header').count(),1);
           assert.equal(await page.locator('.portfolio-footer').count(),1);
-          assert.equal(await page.locator('.portfolio-nav a').count(),5);
+          assert.deepEqual(await page.locator('.portfolio-nav a').allTextContents(), route === 'developer/'
+            ? ['Work', 'Profile', 'Tools', 'History', 'Certs ↗', 'Contact', 'Photography']
+            : ['Work', 'About', 'Contact', 'Developer']);
           const header = await page.locator('.portfolio-header').evaluate(el => {
             const r = el.getBoundingClientRect(), style = getComputedStyle(el);
             const nav = el.querySelector('.portfolio-nav').getBoundingClientRect();
-            return [r.x, r.y, r.width, r.height, style.padding, nav.x, nav.width];
+            if (nav.right > r.right || nav.bottom > r.bottom) throw new Error('Navigation must fit inside header');
+            return [r.x, r.y, r.width, style.padding];
           });
           assert.equal(header[0], 0, 'Header starts at the viewport edge');
           assert.equal(header[2], width, 'Header fills the viewport');
           if (headersByWidth.has(width)) {
-            assert.deepEqual(header, headersByWidth.get(width), 'Destination headers share geometry and padding');
+            assert.deepEqual(header, headersByWidth.get(width), 'Destination headers share viewport width and padding');
           } else headersByWidth.set(width, header);
         }
         assert.ok(
