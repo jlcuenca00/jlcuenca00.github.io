@@ -3,6 +3,12 @@
 .portfolio-header{position:fixed;inset:0 0 auto;width:100%;max-width:none;margin:0;z-index:200;display:flex;align-items:center;gap:24px;min-height:72px;padding:12px 3%;border-bottom:1px solid #292929}
 .portfolio-brand{display:flex;align-items:center;gap:14px;color:#fff;text-decoration:none;white-space:nowrap}.portfolio-brand strong{font:400 22px/1 "Archivo Black",Arial,sans-serif;letter-spacing:-1px}.portfolio-brand span{font-size:13px;font-weight:600}.portfolio-role{font-size:12px;color:#bcbcbc;margin-right:auto}.portfolio-nav{display:flex;align-items:center;gap:22px}.portfolio-header .portfolio-nav a{display:flex;align-items:center;min-height:44px;color:#bbb;font:500 13px/1.4 "JetBrains Mono",ui-monospace,monospace;text-decoration:none}.portfolio-header .portfolio-nav a[aria-current=page]{color:#fff;border-bottom:2px solid currentColor}.portfolio-nav a:hover,.portfolio-footer a:hover{color:#fff}.portfolio-header a:focus-visible,.portfolio-footer a:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .portfolio-footer{display:flex;align-items:center;gap:24px;padding:22px 3%;border-top:1px solid #292929;font-size:12px}.portfolio-footer>a{font-weight:600;color:#eee;text-decoration:none}.portfolio-footer>span{color:#aaa;margin-right:auto}.portfolio-footer nav{display:flex;gap:24px}.portfolio-footer nav a{display:inline-flex;align-items:center;min-height:44px;color:#bbb;text-decoration:none}
+/* Preserve the original destination typography; share only header layout. */
+.portfolio-header{text-transform:uppercase}
+body.dev-page .portfolio-brand strong{font-size:1rem;letter-spacing:-.055em}
+body.photography-page .portfolio-brand strong{font-size:1.15rem;letter-spacing:-.06em}
+body.dev-page .portfolio-header .portfolio-nav a{font-size:12px;font-weight:500;letter-spacing:.04em}
+body.photography-page .portfolio-header .portfolio-nav a{font-size:12px;font-weight:400;letter-spacing:.025em}
 @media(max-width:1000px){
   .portfolio-header{flex-wrap:wrap;gap:0 18px;padding:12px 4% 4px;min-height:104px}
   .portfolio-role{margin-left:auto;margin-right:0}
@@ -10,7 +16,8 @@
   body.dev-page .hero,body.photography-page .creator-hero{padding-top:132px!important}
 }
 @media(max-width:700px){
-  .portfolio-header .portfolio-nav a{font-size:11px}
+  body.dev-page .portfolio-header .portfolio-nav a{font-size:14px}
+  body.photography-page .portfolio-header .portfolio-nav a{font-size:11px}
   .portfolio-header .portfolio-brand span{font-size:12px}
   .portfolio-footer{padding:18px 4%;flex-wrap:wrap;gap:12px 20px}
   .portfolio-footer nav{width:100%;justify-content:space-between;gap:14px}
