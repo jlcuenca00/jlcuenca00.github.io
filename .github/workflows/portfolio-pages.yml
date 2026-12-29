@@ -6,6 +6,7 @@ on:
     paths:
       - "developer/**"
       - "photography/**"
+      - "portfolio-chrome.css"
       - ".github/scripts/rebuild-check.cjs"
       - ".github/workflows/portfolio-pages.yml"
   push:
@@ -13,6 +14,7 @@ on:
     paths:
       - "developer/**"
       - "photography/**"
+      - "portfolio-chrome.css"
       - ".github/scripts/rebuild-check.cjs"
       - ".github/workflows/portfolio-pages.yml"
   workflow_dispatch:

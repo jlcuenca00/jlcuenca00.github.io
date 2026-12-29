@@ -3,13 +3,14 @@ const { chromium } = require("playwright");
 const AxeBuilder = require("@axe-core/playwright").default;
 (async () => {
   const browser = await chromium.launch({ headless: true });
+  const headersByWidth = new Map();
   try {
     for (const route of [
       "developer/",
       "photography/",
       "developer/credentials/",
     ]) {
-      for (const width of [320, 390, 768, 1440]) {
+      for (const width of [320, 390, 768, 1440, 1848]) {
         const context = await browser.newContext({
           viewport: { width, height: 900 },
         });
@@ -24,6 +25,16 @@ const AxeBuilder = require("@axe-core/playwright").default;
           assert.equal(await page.locator('.portfolio-header').count(),1);
           assert.equal(await page.locator('.portfolio-footer').count(),1);
           assert.equal(await page.locator('.portfolio-nav a').count(),5);
+          const header = await page.locator('.portfolio-header').evaluate(el => {
+            const r = el.getBoundingClientRect(), style = getComputedStyle(el);
+            const nav = el.querySelector('.portfolio-nav').getBoundingClientRect();
+            return [r.x, r.y, r.width, r.height, style.padding, nav.x, nav.width];
+          });
+          assert.equal(header[0], 0, 'Header starts at the viewport edge');
+          assert.equal(header[2], width, 'Header fills the viewport');
+          if (headersByWidth.has(width)) {
+            assert.deepEqual(header, headersByWidth.get(width), 'Destination headers share geometry and padding');
+          } else headersByWidth.set(width, header);
         }
         assert.ok(
           await page.evaluate(
@@ -61,16 +72,29 @@ const AxeBuilder = require("@axe-core/playwright").default;
         }
         if (route === "photography/") {
           assert.equal(await page.locator(".gallery-frame").count(), 30);
-          const sizes = await page.locator('.gallery-frame').evaluateAll(nodes=>nodes.map(el=>{const r=el.getBoundingClientRect();return [Math.round(r.width),Math.round(r.height)]}));
-          assert.equal(new Set(sizes.map(JSON.stringify)).size,1,'Landscape tiles must have equal dimensions');
+          const assertUniformTiles = async () => {
+            const sizes = await page.locator('.gallery-frame').evaluateAll(nodes => nodes.map(el => {
+              const r = el.getBoundingClientRect();
+              return [Math.round(r.width), Math.round(r.height)];
+            }));
+            assert.equal(new Set(sizes.map(JSON.stringify)).size, 1, 'All loaded tiles share dimensions');
+            for (const [w, h] of sizes) assert.ok(Math.abs(w / h - 1.5) < .02, 'Every tile uses 3:2');
+          };
+          await assertUniformTiles();
+          await page.evaluate(() => document.querySelectorAll('.gallery-frame img').forEach(img => img.loading = 'eager'));
+          await page.waitForFunction(() => [...document.querySelectorAll('.gallery-frame img')].every(img => img.complete && img.naturalWidth > img.naturalHeight));
+          await page.waitForFunction(() => [...document.querySelectorAll('.gallery-frame')].every(el => el.dataset.orientation === 'landscape'));
+          await assertUniformTiles();
           assert.ok(await page.locator('.gallery-frame img').evaluateAll(images=>images.every(img=>Number(img.getAttribute('width'))>Number(img.getAttribute('height')))), 'Only landscape photos are published');
           assert.ok(await page.locator('.gallery-frame').first().evaluate(el => el.getBoundingClientRect().width < innerWidth * .8), 'Editorial thumbnails must leave room for adjacent work');
           assert.ok(await page.locator('.creator-hero').evaluate(el => el.getBoundingClientRect().height < innerHeight * .8), 'Photography opening must not force a full-screen section');
           assert.equal(await page.locator('.gallery-frame').first().evaluate(el=>getComputedStyle(el).opacity), '1');
           await page.locator('[data-gallery-mode="index"]').click();
           assert.equal(await page.locator('body').evaluate(el=>el.classList.contains('creator-index-mode')),true);
+          await assertUniformTiles();
           await page.locator('[data-gallery-mode="exhibition"]').click();
           assert.equal(await page.locator('body').evaluate(el=>el.classList.contains('creator-index-mode')),false);
+          await assertUniformTiles();
           await page.locator(".gallery-frame").first().click();
           assert.equal(
             await page.locator("#lightbox").getAttribute("aria-hidden"),
